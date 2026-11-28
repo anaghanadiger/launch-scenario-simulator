@@ -100,6 +100,8 @@ pharma-launch-scenario-simulator/
 - Includes scenario weights and a five-year uptake ramp.
 - Provides a rationale for each illustrative assumption.
 
+![Input Assumptions](Screenshots/Input.png)
+
 ### 2. Model Sheet
 - Uses an INDEX formula to retrieve assumptions based on the selected scenario.
 - Calculates peak patients on therapy.
@@ -113,6 +115,8 @@ pharma-launch-scenario-simulator/
 - Applies the automated decision rule.
 - Displays a scenario comparison chart and management summary.
 
+![Executive Summary](Screenshots/GO.png)
+
 ### 4. VBA Automation
 
 The project includes three main VBA procedures:
@@ -122,6 +126,8 @@ The project includes three main VBA procedures:
 | `RunScenarios` | Automatically switches between Low, Base and High scenarios and records results. |
 | `InputsAreValid` | Validates numerical inputs, percentage assumptions, scenario weights and uptake rates. |
 | `ExportSummaryPDF` | Exports the Summary sheet as a PDF report. |
+
+![VBA Automation](Screenshots/VBA.png)
 
 ## Limitations
 
