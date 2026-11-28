@@ -85,11 +85,12 @@ pharma-launch-scenario-simulator/
 │   └── Drug_X_Launch_Summary.pdf
 │
 └── Screenshots/
-    ├── 01_Executive_Summary.png
+    ├── 01_GO.png
     ├── 02_Input_Assumptions.png
     ├── 03_VBA_Automation.png
-    ├── 04_Go_With_Caution.png
-    └── 05_No_Go.png
+    ├── 05_Model.png
+    ├── 06_Go_With_Caution.png
+    └── 07_No_Go.png
 ```
 
 ## How It Works
