@@ -100,13 +100,15 @@ pharma-launch-scenario-simulator/
 - Includes scenario weights and a five-year uptake ramp.
 - Provides a rationale for each illustrative assumption.
 
-![Input Assumptions](Screenshots/Input.png)
+![Input Assumptions](Screenshots/Inputs.png)
 
 ### 2. Model Sheet
 - Uses an INDEX formula to retrieve assumptions based on the selected scenario.
 - Calculates peak patients on therapy.
 - Projects annual patients, revenue and contribution over five years.
 - Calculates total revenue, contribution and net value after launch investment.
+
+![Model](Screenshots/Model.png)
 
 ### 3. Summary Sheet
 - Compares all three scenarios.
